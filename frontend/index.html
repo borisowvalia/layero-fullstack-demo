@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Layero Fullstack Demo — Vite + FastAPI</title>
+    <style>
+      body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+             background: #0b0b10; color: #e6e6ee; display: flex; min-height: 100vh;
+             align-items: center; justify-content: center; margin: 0; }
+      .card { max-width: 480px; padding: 32px; border: 1px solid #1f1f2c; border-radius: 14px;
+              background: #11121a; }
+      .brand { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #8a8aa0; }
+      h1 { font-size: 20px; margin: 12px 0; }
+      code { background: #0b0b10; padding: 2px 6px; border-radius: 4px; color: #9db4ff; }
+      #api { margin-top: 16px; padding: 12px; border-radius: 8px; background: #0b0b10; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="brand">Layero</div>
+      <h1>Fullstack split: Vite SPA + FastAPI</h1>
+      <p>This page is static, served from S3. It calls <code>/api/hello</code>
+         on the same host — the edge routes that to the FastAPI container.</p>
+      <div id="api">calling /api/hello …</div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

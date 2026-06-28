@@ -1,0 +1,5 @@
+{
+  "frontend": { "root": "frontend", "output": "dist" },
+  "backend": { "root": "backend", "runtime": "python_web" },
+  "api_prefix": "/api"
+}
